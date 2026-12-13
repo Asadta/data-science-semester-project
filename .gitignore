@@ -7,10 +7,8 @@ venv/
 # Jupyter
 .ipynb_checkpoints/
 
-# Local data
+# Local raw data
 /data/raw/
-*.csv
-!data/sample.csv
 
 # Credentials and environment files
 .env
