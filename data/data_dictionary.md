@@ -1,7 +1,1 @@
-# Data Dictionary
-
-Document each dataset field here after access has been granted. Do not include confidential values or raw data.
-
-| Field | Type | Description | Allowed values / range |
-|---|---|---|---|
-| <!-- field_name --> | <!-- type --> | <!-- description --> | <!-- constraints --> |
+here is the link of my dataset https://huggingface.co/datasets/alion-io/ghost-job-detection. We are using hugging face ghost job detection dataset. this dataset is gated and can access through generating the token.
