@@ -190,8 +190,8 @@ Never upload your Hugging Face access token or other credentials to GitHub.
 **Group Project – BS Software Engineering**
 
 1. Asad Tasleem – Project Lead
-2. [Group Member 2 Name]
-3. [Group Member 3 Name]
+2. Alia Eman
+3. Sadia Parveen
 
 ### 14. References
 
