@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Local data
+/data/raw/
+*.csv
+!data/sample.csv
+
+# Credentials and environment files
+.env
+*.key
+*.pem
